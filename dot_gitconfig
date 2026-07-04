@@ -1,0 +1,18 @@
+[http]
+	postBuffer = 524288000
+	lowSpeedLimit = 0
+	lowSpeedTime = 999999
+[user]
+	name = Kaio Robson Michel Campos de Araujo
+	email = kaiocamposti@gmail.com
+	signingkey = /home/nmve/.ssh/signing_ed25519.pub
+[init]
+	defaultBranch = main
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = /home/nmve/.config/git/allowed_signers
